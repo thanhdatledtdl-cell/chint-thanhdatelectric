@@ -1,0 +1,13 @@
+Slug,Ten_danh_muc,Mo_ta,Thu_tu,Trang_thai
+mcb,"MCB Chint NXB-63, DZ47","Aptomat tép MCB Chint dòng NXB-63, DZ47 bảo vệ quá tải, ngắn mạch cho tủ điện công nghiệp và dân dụng.",1,Dang
+rcbo,"RCBO chống rò Chint NXBLE, DZ47LE","Aptomat chống rò RCBO Chint dòng NXBLE, DZ47LE bảo vệ người và chống cháy do rò điện.",2,Dang
+mccb,"MCCB Chint NM1, NXM","Aptomat khối MCCB Chint dòng NM1, NXM cho tủ tổng, tủ phân phối nhà xưởng.",3,Dang
+acb,ACB Chint NA1,"Máy cắt không khí ACB Chint dòng NA1 cho tủ MSB dòng lớn, bảo vệ chọn lọc hệ thống điện nhà máy.",4,Dang
+contactor,"Contactor Chint NC1, NXC","Khởi động từ contactor Chint dòng NC1, NXC điều khiển động cơ và tải công nghiệp.",5,Dang
+relay-nhiet,Relay nhiệt Chint NR2,"Relay nhiệt Chint dòng NR2 bảo vệ quá tải cho động cơ, lắp kèm contactor NC1, NXC.",6,Dang
+bien-tan,"Biến tần Chint NVF2, NVF3","Biến tần Chint dòng NVF2, NVF3 điều khiển tốc độ động cơ bơm, quạt, băng tải, tiết kiệm điện.",7,Dang
+khoi-dong-mem,Khởi động mềm Chint NJR2,"Khởi động mềm Chint dòng NJR2 giảm dòng khởi động cho động cơ bơm, quạt, máy nén.",8,Dang
+plc,PLC Chint,"PLC Chint cho tự động hóa máy, băng tải, tủ điều khiển nhà xưởng, đối chiếu catalog đúng mã khi đặt.",9,Dang
+hmi,Màn hình HMI Chint,"Màn hình cảm ứng HMI Chint giám sát, vận hành máy và dây chuyền sản xuất, đối chiếu catalog đúng mã.",10,Dang
+dieu-khien,"Nút nhấn NP2, đèn báo ND16, relay JQX Chint","Nút nhấn NP2, đèn báo ND16 và relay trung gian JQX Chint cho tủ điều khiển, tủ máy.",11,Dang
+bao-ve-ats,"ATS NZ7, chống sét NU6 Chint",Bộ chuyển nguồn tự động ATS Chint NZ7 và thiết bị chống sét lan truyền NU6 cho tủ điện công trình.,12,Dang
